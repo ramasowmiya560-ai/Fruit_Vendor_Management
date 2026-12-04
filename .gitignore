@@ -9,3 +9,6 @@ frontend/dist/
 .vscode/
 *.iml
 .env
+
+# Local Spring Boot credentials
+**/application.properties
